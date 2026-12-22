@@ -194,6 +194,8 @@ Overall, the project highlights how Reinforcement Learning can support intellige
 
 **Application:** Competitive Pricing Optimization
 
+---
+
 AUTHOR
 
 Madhumitha U
